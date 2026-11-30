@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import {
   Menu, X, Phone, Mail, MapPin, ChevronDown,
   Shield, Camera, ScanFace, MonitorSmartphone, BrainCircuit,
-  Instagram, Facebook
+  Instagram, Facebook, Linkedin
 } from 'lucide-react'
 import styles from './Header.module.css'
 import logoBwe from '../../assets/logo-bwe-transparent.png'
@@ -205,6 +205,14 @@ export default function Header() {
                 className={styles.topSocialIcon}
               >
                 <Facebook size={14} />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/bwe-inove/"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className={styles.topSocialIcon}
+              >
+                <Linkedin size={14} />
               </a>
             </div>
           </div>

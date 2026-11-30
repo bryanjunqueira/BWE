@@ -28,3 +28,6 @@ Thumbs.db
 
 # Log do servidor de desenvolvimento
 dev.log
+
+# Pacotes de deploy (cPanel) — gerar com npm run build
+*.zip
