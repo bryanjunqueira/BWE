@@ -1,30 +1,40 @@
-import { Star } from 'lucide-react'
+import { Star, ExternalLink } from 'lucide-react'
 import AnimatedSection from '../ui/AnimatedSection'
 import styles from './Testimonials.module.css'
 
-// Placeholder testimonials — to be replaced with real content from Wendel
+const GOOGLE_REVIEW_URL = 'https://g.page/r/CV08JALYw9EmEBM/review'
+
+// Avaliações reais do Perfil da Empresa no Google (texto mantido como o cliente escreveu)
 const TESTIMONIALS = [
   {
     id: 1,
-    name: '[Nome do cliente]',
-    role: '[Tipo de imóvel — residencial / comercial]',
-    text: '[Depoimento do cliente a ser inserido. Descreva sua experiência com a BWE Monitoramento, o atendimento recebido e os resultados obtidos.]',
+    name: 'Cristiane Oliveira da Silva Santos',
+    role: 'Avaliação no Google',
+    text: 'Que isso Brazeolll, se tivesse mais estrelas no Google eu daria. Super recomendo, serviço de excelência. Ótimo atendimento, agilidade no serviço. Funcionário Gabriel está de parabéns. Arrumou o motor do meu portão, ainda deixou ele com uma peça que eu nem sabia pra amortecer o fechamento do portão. E ainda me deixou com 3 controles. Demais esse menino.',
     rating: 5,
     avatar: null,
   },
   {
     id: 2,
-    name: '[Nome do cliente]',
-    role: '[Tipo de imóvel — residencial / comercial]',
-    text: '[Depoimento do cliente a ser inserido. Descreva sua experiência com a BWE Monitoramento, o atendimento recebido e os resultados obtidos.]',
+    name: 'Raizys Sistemas',
+    role: 'Avaliação no Google',
+    text: 'Melhor empresa de monitoramento. Somos clientes a mais de 5 anos e sempre muito bem atendidos.',
     rating: 5,
     avatar: null,
   },
   {
     id: 3,
-    name: '[Nome do cliente]',
-    role: '[Tipo de imóvel — residencial / comercial]',
-    text: '[Depoimento do cliente a ser inserido. Descreva sua experiência com a BWE Monitoramento, o atendimento recebido e os resultados obtidos.]',
+    name: 'Laylla Hancock',
+    role: 'Avaliação no Google',
+    text: 'Câmera instalada por indicação! Excelente prestação do serviço.',
+    rating: 5,
+    avatar: null,
+  },
+  {
+    id: 4,
+    name: 'Adilson Silva',
+    role: 'Avaliação no Google',
+    text: 'Empresa top! Super recomendo.',
     rating: 5,
     avatar: null,
   },
@@ -52,12 +62,9 @@ export default function Testimonials() {
             O que dizem<br />nossos clientes
           </h2>
           <p className={styles.subheading}>
-            Depoimentos reais de quem escolheu a BWE Monitoramento para proteger
-            seu patrimônio.
+            Avaliações reais de quem escolheu a BWE Monitoramento para proteger
+            seu patrimônio, direto do nosso perfil no Google.
           </p>
-          <div className={styles.placeholder}>
-            <span>⚠ Seção aguardando depoimentos reais — conteúdo a ser fornecido pelo Wendel</span>
-          </div>
         </AnimatedSection>
 
         <div className={styles.grid}>
@@ -82,6 +89,19 @@ export default function Testimonials() {
             </AnimatedSection>
           ))}
         </div>
+
+        <AnimatedSection className={styles.footer} delay={200}>
+          <a
+            href={GOOGLE_REVIEW_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-ghost-blue"
+            id="testimonials-google-review"
+          >
+            Avalie a BWE no Google
+            <ExternalLink size={16} />
+          </a>
+        </AnimatedSection>
 
       </div>
     </section>

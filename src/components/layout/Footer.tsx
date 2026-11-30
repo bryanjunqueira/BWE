@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Instagram, Facebook, MessageCircle, Phone, Mail, MapPin } from 'lucide-react'
+import { Instagram, Facebook, Linkedin, MessageCircle, Phone, Mail, MapPin } from 'lucide-react'
 import styles from './Footer.module.css'
 import logoWhite from '../../assets/logo-white.png'
 import { SOLUTIONS, getSolutionPath } from '../../data/solutions'
@@ -67,6 +67,14 @@ export default function Footer() {
                 aria-label="Facebook"
               >
                 <Facebook size={18} />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/bwe-inove/"
+                rel="noopener noreferrer"
+                className={styles.socialIcon}
+                aria-label="LinkedIn"
+              >
+                <Linkedin size={18} />
               </a>
               <a
                 href="https://wa.me/5511954744900"
